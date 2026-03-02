@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="lab4/lab4.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="lab4/lab4.csproj" Id="f559aea1-527b-449d-a54b-b58137f75fee" />
 </Solution>
